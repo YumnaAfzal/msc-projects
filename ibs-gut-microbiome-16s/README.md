@@ -24,5 +24,10 @@ Alpha diversity did not differ significantly. Community composition differed mod
 
 The groups overlap considerably, even where the female comparison was statistically significant.
 
+## Phylogenetic analysis
+![Maximum-likelihood tree of the 50 most abundant OTUs](phylogenetic-tree.png)
+
+The 50 most abundant OTUs clustered mainly by phylum, not by IBS status or sex. Colours show the sample group of each representative sequence, not OTUs unique to that group.
+
 ## Limitations
 Small groups (n=10). The female result is borderline and not corrected for multiple comparisons. Rarefaction curves did not fully plateau.

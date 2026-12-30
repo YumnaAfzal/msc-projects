@@ -28,3 +28,6 @@ The biomarkers explain only a small part of the variation in drinking, and the m
 ## Tools
 Python, pandas, NumPy, scikit-learn, XGBoost, Google Colab
 
+## Team and my contribution
+This was a group project. I was involved in all stages, including data preprocessing and exploratory analysis, feature engineering, model development and the discussion.
+

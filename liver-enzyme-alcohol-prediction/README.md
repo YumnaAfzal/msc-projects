@@ -22,6 +22,10 @@ Ridge regression performed best in cross-validation (RMSE 2.72, R² 0.10).
 
 GGT was the most important predictor in the Random Forest analysis.
 
+![Actual vs predicted drinks per day from Ridge regression](actual-vs-predicted.png)
+
+Predictions cluster at the lower end, so heavier drinkers are underestimated.
+
 ## Limitations
 The biomarkers explain only a small part of the variation in drinking, and the model underestimates heavier drinkers. The data is small and male-only, with no age or BMI. It is not suitable for clinical use.
 
